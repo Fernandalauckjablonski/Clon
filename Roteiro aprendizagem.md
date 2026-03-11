@@ -14,6 +14,7 @@ Dimensao de Programacao - semana 2 e 3
     - Assistir aulas _ OK (8/8)
 - Docker + Python
     - Ler e reproduzir no Git Lab _ OK (3/3)
+            1. https://gitlab.com/Fernandalauckjablonski/Projeto-MOCIA/-/tree/a174b173f7dce6a9e0e5e25ef06d2c479ca0230a/Docker%20+%20Python
 - Programacao Python
     - Aula Python 3 _ (1/39)
     - Exercicios Python 3
