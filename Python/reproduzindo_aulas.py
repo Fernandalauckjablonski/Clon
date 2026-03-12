@@ -80,3 +80,16 @@ coordenadas = (4, 5, 6)
 def digaOi():
     print("Oi!")
 digaOi() # precisamos chamar a funcao para ela rodar
+digaOi("Fernanda")
+
+def diga(nome, idade):
+    print("Oi," + nome + ", sua idade e" + str(idade))
+diga("Fernanda", "18")
+
+# Aula 12: Instrucao return
+def cubo(num):
+    return num*num*num
+result = cubo(3)
+print(result)
+
+# Aula 13: Instrucoes condicionais no python
