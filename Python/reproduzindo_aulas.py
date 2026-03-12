@@ -1,0 +1,71 @@
+# Aula 3:
+print("Hello World!")
+## estou utilizando o VS Code para treinar e rodar os codigos.
+
+# Aula 4:
+nome = "Pedro"
+idade = "23"
+
+print("Conhe;o um homem chamado " + nome + ",")
+print("ele tem " + idade + "anos")
+print("Ele gosta de se chamar " + nome + ",")
+print("mas nao gosta de ter" + idade + "anos.")
+
+# Aula 5:
+print("Fernanda\nJablonski")
+# a.lower = tudo em minusculo
+# a.upper = tudo minusculo
+# leng(a) = caracteres
+# a[0] = mostrar primeiro caracter
+# a.index("") = saber em que local esta a letra especifica
+# a.replace("", "") = trocar palavras
+
+# Aula 6: Aritmetica Basica
+print(3 + 4)
+print(10 - 5)
+print(3 * 4)
+print(10 / 3)
+print(10 // 3)  # divisao inteira
+print(10 % 3)   # resto da divisao
+print(3 ** 2)   # exponenciacao
+print(pow(5, 2)) # potencia
+print(min(5, 2)) # mostrar o valor menor
+from math import
+print(floor(3.7)) # arredonda para menos
+print(ceil(3.7)) # arredonda para mais
+print(round(3.7)) # arredonda para o mais proximo
+print(sqrt(36)) # raiz quadrada
+
+# Aula 7: Interagindo com o usuario (input)
+
+nome = input("Qual seu nome? ") 
+idade = input("Qual sua idade? ") 
+peso = input("Qual seu peso? ") 
+print("Oi" + nome + ", sua idade e " + idade)
+
+# Aula 8: Construindo uma calculadora
+n1 = float(input())
+n2 = float(input())
+
+som = n1 + n2
+sub = n1 - n2
+vez = n1*n2
+div = n1/n2
+
+conta = input()
+
+if conta == soma:
+    print(som)
+if conta == subitracao:
+    print(sub)
+if conta == vezes:
+    print(vez)
+if conta == divisao:
+    print(div)
+else: 
+    print("Nao foi possivel realizar a operacao\nPor favor, tente novamente")
+
+# Aula 9: Listas
+frutas = ["Uva", "Abacaxi", "Maca"]
+
+lista_misturada = ["Uva", 45, True]
