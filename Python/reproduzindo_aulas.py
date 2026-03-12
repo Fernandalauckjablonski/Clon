@@ -93,3 +93,14 @@ result = cubo(3)
 print(result)
 
 # Aula 13: Instrucoes condicionais no python
+acordei = True
+fome = True
+
+if acordei and fome:
+    print("Eu faco meu cafe da manha")
+elif acordei != fome:
+    print("Acordei, mas estou sem fome")
+else:
+    print("Estou dormindo")
+
+# Aula 14: Operadores no python
