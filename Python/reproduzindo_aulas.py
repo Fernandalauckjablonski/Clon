@@ -481,4 +481,104 @@ except ValueError as e:
 except Exception as e:
     print(f"Erro inesperado: {e}")
 
-# Aula 27:
+# Aula 27-30: Manipulando arquivos 
+## permite ler, escrever e manipular arquivos no sistema
+# r = leitura
+# w = escrita (sobrescreve o arquivo)
+# a = anexar (adiciona ao final do arquivo)
+# x = criação exclusiva (falha se o arquivo já existir)
+
+# Escrevendo em um arquivo
+def escrever_arquivo(nome_arquivo, conteudo):
+    try:
+        with open(nome_arquivo, 'w', encoding='utf-8') as arquivo:
+            arquivo.write(conteudo)
+        print(f"Arquivo '{nome_arquivo}' criado com sucesso!")
+    except Exception as e:
+        print(f"Erro ao escrever arquivo: {e}")
+
+# Lendo um arquivo
+def ler_arquivo_completo(nome_arquivo):
+    try:
+        with open(nome_arquivo, 'r', encoding='utf-8') as arquivo:
+            conteudo = arquivo.read()
+            return conteudo
+    except FileNotFoundError:
+        print(f"Arquivo '{nome_arquivo}' não encontrado!")
+        return None
+    except Exception as e:
+        print(f"Erro ao ler arquivo: {e}")
+        return None
+
+# Adicionando conteúdo a um arquivo existente
+def adicionar_ao_arquivo(nome_arquivo, conteudo):
+    try:
+        with open(nome_arquivo, 'a', encoding='utf-8') as arquivo:
+            arquivo.write(conteudo)
+        print(f"Conteúdo adicionado ao arquivo '{nome_arquivo}'!")
+    except Exception as e:
+        print(f"Erro ao adicionar conteúdo: {e}")
+
+# Lendo arquivo linha por linha
+def ler_linhas(nome_arquivo):
+    try:
+        with open(nome_arquivo, 'r', encoding='utf-8') as arquivo:
+            linhas = arquivo.readlines()
+            return linhas
+    except FileNotFoundError:
+        print(f"Arquivo '{nome_arquivo}' não encontrado!")
+        return []
+    except Exception as e:
+        print(f"Erro ao ler linhas: {e}")
+        return []
+
+# Exemplo prático: sistema de notas
+def salvar_notas(nome_aluno, notas):
+    nome_arquivo = f"notas_{nome_aluno.lower().replace(' ', '_')}.txt"
+    conteudo = f"Aluno: {nome_aluno}\n"
+    conteudo += f"Notas: {', '.join(map(str, notas))}\n"
+    conteudo += f"Média: {sum(notas)/len(notas):.2f}\n"
+    conteudo += f"Data: {__import__('datetime').datetime.now().strftime('%d/%m/%Y %H:%M')}\n"
+    
+    escrever_arquivo(nome_arquivo, conteudo)
+    return nome_arquivo
+
+def carregar_notas(nome_arquivo):
+    linhas = ler_linhas(nome_arquivo)
+    if linhas:
+        print("Conteúdo do arquivo:")
+        for linha in linhas:
+            print(linha.strip())
+
+# Exemplo de uso
+print("\n=== Sistema de Manipulação de Arquivos ===")
+
+# Criando um arquivo de exemplo
+texto_exemplo = """Este é um exemplo de arquivo de texto.
+Podemos escrever múltiplas linhas.
+Python torna fácil trabalhar com arquivos!"""
+
+escrever_arquivo("exemplo.txt", texto_exemplo)
+
+# Lendo o arquivo criado
+print("\nConteúdo do arquivo:")
+conteudo = ler_arquivo_completo("exemplo.txt")
+if conteudo:
+    print(conteudo)
+
+# Adicionando mais conteúdo
+adicionar_ao_arquivo("exemplo.txt", "\n\nEsta linha foi adicionada depois!")
+
+# Lendo novamente
+print("\nConteúdo após adição:")
+linhas = ler_linhas("exemplo.txt")
+for i, linha in enumerate(linhas, 1):
+    print(f"Linha {i}: {linha.strip()}")
+
+# Exemplo com notas de aluno
+nome_estudante = "Maria Silva"
+notas_estudante = [8.5, 9.0, 7.5, 8.8]
+arquivo_criado = salvar_notas(nome_estudante, notas_estudante)
+
+print(f"\nArquivo de notas criado: {arquivo_criado}")
+carregar_notas(arquivo_criado)
