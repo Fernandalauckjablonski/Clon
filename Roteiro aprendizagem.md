@@ -15,7 +15,7 @@ Dimensao de Programacao - semana 2 e 3
 - Docker + Python
     - Ler e reproduzir no Git Lab _ OK (3/3) - [pasta Docker + Python](https://gitlab.com/Fernandalauckjablonski/Projeto-MOCIA/-/tree/a174b173f7dce6a9e0e5e25ef06d2c479ca0230a/Docker%20+%20Python)
 - Programacao Python
-    - Aula Python 3 _ OK (39/39) - [reproducao da aula](https://gitlab.com/Fernandalauckjablonski/Projeto-MOCIA/-/blob/e44882d67ac21d521f19b9b30249a126d124ee1a/Python/reproduzindo_aulas.py)
+    - Aula Python 3 _ OK (39/39) - [reproducao da aula]
     - Exercicios Python 3
     - Aula Flasck e reproduzir exemplos
 - Python + Criptografia
