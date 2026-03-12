@@ -349,3 +349,136 @@ for i in range(linhas):
 print("\nMatriz 3x4 preenchida com zeros:")
 for linha in matriz_vazia:
     print(linha)
+
+# Aula 25: Comentarios em python 
+## comentarios sao textos que nao sao executados pelo interpretador
+## servem para explicar o codigo e tornar mais legivel
+## em python usamos # para comentarios de uma linha
+## para comentarios de multiplas linhas podemos usar """ ou '''
+
+# Este é um comentário de uma linha
+
+"""
+Este é um comentário
+de múltiplas linhas
+usando aspas triplas
+"""
+
+'''
+Este também é um comentário
+de múltiplas linhas
+usando aspas simples triplas
+'''
+
+# Comentários são úteis para:
+# 1. Explicar código complexo
+# 2. Documentar funções e classes
+# 3. Deixar notas para outros programadores
+# 4. Temporariamente desabilitar código
+
+def calcular_media(notas):
+    """
+    Função que calcula a média de uma lista de notas
+    
+    Args:
+        notas (list): Lista com as notas do aluno
+    
+    Returns:
+        float: Média das notas
+    """
+    # Verifica se a lista não está vazia
+    if len(notas) == 0:
+        return 0
+    
+    # Calcula a soma das notas
+    soma = sum(notas)
+    
+    # Retorna a média
+    return soma / len(notas)
+
+# Exemplo de uso da função
+notas_aluno = [8.5, 9.0, 7.5, 8.0]
+media = calcular_media(notas_aluno)
+print(f"Média do aluno: {media}")
+
+# Comentários também podem ser usados para desabilitar código temporariamente
+# print("Esta linha não será executada")
+
+# Aula 26: Try e Except em python
+## tratamento de erros e excecoes
+## permite que o programa continue executando mesmo quando ocorre um erro
+
+# Exemplo básico de try/except
+try:
+    numero = int(input("Digite um número: "))
+    resultado = 10 / numero
+    print(f"10 dividido por {numero} é {resultado}")
+except ValueError:
+    print("Erro: Você deve digitar um número válido!")
+except ZeroDivisionError:
+    print("Erro: Não é possível dividir por zero!")
+
+# Try/except com else e finally
+try:
+    idade = int(input("Digite sua idade: "))
+except ValueError:
+    print("Idade inválida!")
+else:
+    # Executa apenas se não houver erro
+    print(f"Sua idade é {idade} anos")
+finally:
+    # Sempre executa, independente de erro ou não
+    print("Fim da verificação de idade")
+
+# Exemplo prático: lendo um arquivo
+def ler_arquivo(nome_arquivo):
+    try:
+        with open(nome_arquivo, 'r') as arquivo:
+            conteudo = arquivo.read()
+            return conteudo
+    except FileNotFoundError:
+        print(f"Erro: O arquivo '{nome_arquivo}' não foi encontrado!")
+        return None
+    except PermissionError:
+        print(f"Erro: Sem permissão para ler o arquivo '{nome_arquivo}'!")
+        return None
+
+# Função para validar entrada do usuário
+def obter_numero_valido():
+    while True:
+        try:
+            numero = float(input("Digite um número: "))
+            return numero
+        except ValueError:
+            print("Entrada inválida! Digite apenas números.")
+
+# Exemplo de uso
+print("Calculadora segura:")
+try:
+    num1 = obter_numero_valido()
+    operacao = input("Digite a operação (+, -, *, /): ")
+    num2 = obter_numero_valido()
+    
+    if operacao == "+":
+        resultado = num1 + num2
+    elif operacao == "-":
+        resultado = num1 - num2
+    elif operacao == "*":
+        resultado = num1 * num2
+    elif operacao == "/":
+        if num2 == 0:
+            raise ZeroDivisionError("Divisão por zero não é permitida!")
+        resultado = num1 / num2
+    else:
+        raise ValueError("Operação inválida!")
+    
+    print(f"Resultado: {num1} {operacao} {num2} = {resultado}")
+
+except ZeroDivisionError as e:
+    print(f"Erro matemático: {e}")
+except ValueError as e:
+    print(f"Erro de valor: {e}")
+except Exception as e:
+    print(f"Erro inesperado: {e}")
+
+# Aula 27:

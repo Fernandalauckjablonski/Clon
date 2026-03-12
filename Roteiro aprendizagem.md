@@ -21,7 +21,7 @@ Dimensao de Programacao - semana 2 e 3
 - Python + Criptografia
     - Exercicios Cryptopals
 
-Dimensao de Identidade - semana 4 
+Dimensao de Identidade - semana 3 
 - OAuth 2.0 + OIDC + Keycloack
     - Aulas 8-10
     - Assistir apresentacao
@@ -29,7 +29,7 @@ Dimensao de Identidade - semana 4
 - OpenID Federation
     - Assistir treinamento
 
-Dimensao IA - semana 5
+Dimensao IA - semana 4
 - Agentes de IA
     - Assistir video
     - Ler materiais (1,2,3)
@@ -37,7 +37,7 @@ Dimensao IA - semana 5
     - Assistir video
     - Pratica
 
-Dimensao Academica - semana 6
+Dimensao Academica - semana 4
 - Como ler artugos academicos
     - Ler artigos
     - Exercicio: esolher um artigo, responder perguntas.
