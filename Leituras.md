@@ -1,5 +1,9 @@
-[A GitHub Issue Title Compromised 4,000 Developer Machines ](https://grith.ai/blog/clinejection-when-your-ai-tool-installs-another)
-[AI And The Ship of Theseus ](https://lucumr.pocoo.org/2026/3/5/theseus/)
-[Filesystems are having a moment](https://madalitso.me/notes/why-everyone-is-talking-about-filesystems/)
-[How to win a best paper award](https://nicholas.carlini.com/writing/2026/how-to-win-a-best-paper-award.html)
-[Key Cybver Security Statistics for 2026](https://www.sentinelone.com/cybersecurity-101/cybersecurity/cyber-security-statistics/)
+- [A GitHub Issue Title Compromised 4,000 Developer Machines ](https://grith.ai/blog/clinejection-when-your-ai-tool-installs-another)
+
+- [AI And The Ship of Theseus ](https://lucumr.pocoo.org/2026/3/5/theseus/)
+
+- [Filesystems are having a moment](https://madalitso.me/notes/why-everyone-is-talking-about-filesystems/)
+
+- [How to win a best paper award](https://nicholas.carlini.com/writing/2026/how-to-win-a-best-paper-award.html)
+
+- [Key Cybver Security Statistics for 2026](https://www.sentinelone.com/cybersecurity-101/cybersecurity/cyber-security-statistics/)
