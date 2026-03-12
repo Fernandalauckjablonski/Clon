@@ -107,3 +107,17 @@ else:
 ## operadores aritmeticos: +, -, *, /, //, %, **
 ## operadores de comparacao: ==, !=, <, >, <=, >=
 ## operadores logicos: and, or, not
+## operadores de atribuicao: +=, -=, *=, /=, %=, **=, //=
+
+# Aula 15: Instrucoes condicionais e comparacoes 
+def max_num(num1, num2, num3):
+    if num1>= num2 and num1 >= num3:
+        return num1
+    elif num2 >= num1 and num2 >= num3:
+        return num2
+    else:
+        return num3
+print(max_num(11, 11.5, 5))
+
+## Aula 16: Calculadora melhorada
+# (ja fiz na aula 8)
