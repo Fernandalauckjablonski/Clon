@@ -582,3 +582,582 @@ arquivo_criado = salvar_notas(nome_estudante, notas_estudante)
 
 print(f"\nArquivo de notas criado: {arquivo_criado}")
 carregar_notas(arquivo_criado)
+
+# Aula 31-32: Modulos ## permitem organizar e reutilizar codigo
+## dividir programas grandes em arquivos menores e mais gerenciaveis
+
+# Importando modulos built-in do Python
+import math
+import random
+import datetime
+import os
+
+# Usando funcoes do modulo math
+print("\n=== Modulo Math ===")
+print(f"Raiz quadrada de 16: {math.sqrt(16)}")
+print(f"Pi: {math.pi}")
+print(f"Seno de 90 graus: {math.sin(math.radians(90))}")
+print(f"Logaritmo de 10: {math.log10(10)}")
+
+# Usando funcoes do modulo random
+print("\n=== Modulo Random ===")
+print(f"Numero aleatorio entre 1 e 10: {random.randint(1, 10)}")
+print(f"Numero aleatorio float: {random.random()}")
+
+cores = ["vermelho", "azul", "verde", "amarelo"]
+print(f"Cor aleatoria: {random.choice(cores)}")
+
+numeros = [1, 2, 3, 4, 5]
+random.shuffle(numeros)
+print(f"Lista embaralhada: {numeros}")
+
+# Usando modulo datetime
+print("\n=== Modulo Datetime ===")
+agora = datetime.datetime.now()
+print(f"Data e hora atual: {agora}")
+print(f"Apenas a data: {agora.date()}")
+print(f"Apenas a hora: {agora.time()}")
+print(f"Formatado: {agora.strftime('%d/%m/%Y %H:%M:%S')}")
+
+# Calculando diferenca de datas
+nascimento = datetime.date(1990, 5, 15)
+hoje = datetime.date.today()
+idade = hoje - nascimento
+print(f"Dias vividos: {idade.days}")
+
+# Usando modulo os
+print("\n=== Modulo OS ===")
+print(f"Diretorio atual: {os.getcwd()}")
+print(f"Sistema operacional: {os.name}")
+
+# Listando arquivos no diretorio atual
+try:
+    arquivos = os.listdir('.')
+    print("Arquivos no diretorio atual:")
+    for arquivo in arquivos[:5]:  # mostra apenas os primeiros 5
+        print(f"  - {arquivo}")
+except Exception as e:
+    print(f"Erro ao listar arquivos: {e}")
+
+# Importando funcoes especificas
+from math import sqrt, pi, sin, cos
+from random import randint, choice
+
+print(f"\nUsando imports especificos:")
+print(f"Raiz de 25: {sqrt(25)}")
+print(f"Numero aleatorio: {randint(1, 100)}")
+
+# Criando alias para modulos
+import datetime as dt
+import random as rd
+
+print(f"Data com alias: {dt.date.today()}")
+print(f"Random com alias: {rd.choice(['A', 'B', 'C'])}")
+
+# Exemplo pratico: gerador de senhas
+def gerar_senha(tamanho=8):
+    import string
+    caracteres = string.ascii_letters + string.digits + "!@#$%"
+    senha = ''.join(random.choice(caracteres) for _ in range(tamanho))
+    return senha
+
+print(f"\nSenha gerada: {gerar_senha(12)}")
+
+# Exemplo pratico: calculadora cientifica
+def calculadora_cientifica():
+    print("\n=== Calculadora Cientifica ===")
+    print("1. Raiz quadrada")
+    print("2. Potencia")
+    print("3. Logaritmo")
+    print("4. Seno")
+    print("5. Cosseno")
+    
+    try:
+        opcao = int(input("Escolha uma opcao: "))
+        numero = float(input("Digite um numero: "))
+        
+        if opcao == 1:
+            resultado = math.sqrt(numero)
+            print(f"Raiz quadrada de {numero}: {resultado}")
+        elif opcao == 2:
+            expoente = float(input("Digite o expoente: "))
+            resultado = math.pow(numero, expoente)
+            print(f"{numero} elevado a {expoente}: {resultado}")
+        elif opcao == 3:
+            resultado = math.log10(numero)
+            print(f"Log10 de {numero}: {resultado}")
+        elif opcao == 4:
+            resultado = math.sin(math.radians(numero))
+            print(f"Seno de {numero} graus: {resultado}")
+        elif opcao == 5:
+            resultado = math.cos(math.radians(numero))
+            print(f"Cosseno de {numero} graus: {resultado}")
+        else:
+            print("Opcao invalida!")
+    except ValueError:
+        print("Entrada invalida!")
+    except Exception as e:
+        print(f"Erro: {e}")
+
+# Executar calculadora
+calculadora_cientifica()
+
+# Exemplo: sistema de backup de arquivos
+def fazer_backup():
+    import shutil
+    import os
+    
+    try:
+        # Criar pasta de backup se nao existir
+        if not os.path.exists('backup'):
+            os.makedirs('backup')
+        
+        # Nome do backup com timestamp
+        timestamp = datetime.datetime.now().strftime('%Y%m%d_%H%M%S')
+        nome_backup = f"backup/backup_{timestamp}.txt"
+        
+        # Copiar arquivo de exemplo se existir
+        if os.path.exists('exemplo.txt'):
+            shutil.copy2('exemplo.txt', nome_backup)
+            print(f"Backup criado: {nome_backup}")
+        else:
+            print("Arquivo exemplo.txt nao encontrado para backup")
+    
+    except Exception as e:
+        print(f"Erro ao fazer backup: {e}")
+
+fazer_backup()
+
+# Aula 33: Classes e objetos em python 
+## programacao orientada a objetos (POO)
+## permite criar objetos que contem dados (atributos) e funcoes (metodos)
+
+# Definindo uma classe simples
+class Pessoa:
+    def __init__(self, nome, idade):
+        self.nome = nome
+        self.idade = idade
+    
+    def apresentar(self):
+        print(f"Oi, eu sou {self.nome} e tenho {self.idade} anos")
+    
+    def fazer_aniversario(self):
+        self.idade += 1
+        print(f"Parabens! Agora {self.nome} tem {self.idade} anos")
+
+# Criando objetos (instancias) da classe
+pessoa1 = Pessoa("Ana", 25)
+pessoa2 = Pessoa("Carlos", 30)
+
+# Usando metodos dos objetos
+pessoa1.apresentar()
+pessoa2.apresentar()
+
+pessoa1.fazer_aniversario()
+
+# Exemplo mais complexo: classe Conta Bancaria
+class ContaBancaria:
+    def __init__(self, titular, saldo_inicial=0):
+        self.titular = titular
+        self.saldo = saldo_inicial
+        self.historico = []
+    
+    def depositar(self, valor):
+        if valor > 0:
+            self.saldo += valor
+            self.historico.append(f"Deposito: +R${valor:.2f}")
+            print(f"Deposito de R${valor:.2f} realizado. Saldo atual: R${self.saldo:.2f}")
+        else:
+            print("Valor de deposito deve ser positivo!")
+    
+    def sacar(self, valor):
+        if valor > 0:
+            if valor <= self.saldo:
+                self.saldo -= valor
+                self.historico.append(f"Saque: -R${valor:.2f}")
+                print(f"Saque de R${valor:.2f} realizado. Saldo atual: R${self.saldo:.2f}")
+            else:
+                print("Saldo insuficiente!")
+        else:
+            print("Valor de saque deve ser positivo!")
+    
+    def consultar_saldo(self):
+        print(f"Saldo atual de {self.titular}: R${self.saldo:.2f}")
+        return self.saldo
+    
+    def extrato(self):
+        print(f"\n=== Extrato de {self.titular} ===")
+        if self.historico:
+            for transacao in self.historico:
+                print(transacao)
+        else:
+            print("Nenhuma transacao realizada")
+        print(f"Saldo atual: R${self.saldo:.2f}")
+
+# Exemplo de uso da classe ContaBancaria
+conta1 = ContaBancaria("Maria Silva", 1000)
+conta2 = ContaBancaria("Joao Santos")
+
+conta1.consultar_saldo()
+conta1.depositar(500)
+conta1.sacar(200)
+conta1.extrato()
+
+conta2.depositar(300)
+conta2.sacar(50)
+conta2.extrato()
+
+# Exemplo: classe Carro
+class Carro:
+    def __init__(self, marca, modelo, ano, cor):
+        self.marca = marca
+        self.modelo = modelo
+        self.ano = ano
+        self.cor = cor
+        self.velocidade = 0
+        self.ligado = False
+    
+    def ligar(self):
+        if not self.ligado:
+            self.ligado = True
+            print(f"{self.marca} {self.modelo} foi ligado!")
+        else:
+            print("O carro ja esta ligado!")
+    
+    def desligar(self):
+        if self.ligado and self.velocidade == 0:
+            self.ligado = False
+            print(f"{self.marca} {self.modelo} foi desligado!")
+        elif self.velocidade > 0:
+            print("Nao e possivel desligar o carro em movimento!")
+        else:
+            print("O carro ja esta desligado!")
+    
+    def acelerar(self, incremento):
+        if self.ligado:
+            self.velocidade += incremento
+            print(f"Acelerando... Velocidade atual: {self.velocidade} km/h")
+        else:
+            print("Ligue o carro primeiro!")
+    
+    def frear(self, decremento):
+        if self.ligado:
+            self.velocidade = max(0, self.velocidade - decremento)
+            print(f"Freando... Velocidade atual: {self.velocidade} km/h")
+        else:
+            print("O carro esta desligado!")
+    
+    def info(self):
+        status = "ligado" if self.ligado else "desligado"
+        print(f"{self.marca} {self.modelo} ({self.ano}) - Cor: {self.cor}")
+        print(f"Status: {status}, Velocidade: {self.velocidade} km/h")
+
+# Testando a classe Carro
+meu_carro = Carro("Toyota", "Corolla", 2020, "Prata")
+meu_carro.info()
+meu_carro.ligar()
+meu_carro.acelerar(30)
+meu_carro.acelerar(20)
+meu_carro.frear(15)
+meu_carro.frear(35)
+meu_carro.desligar()
+meu_carro.info()
+
+# Aula 34: Sets
+## estruturas de dados que armazenam elementos unicos (sem duplicatas)
+## sao mutaveis mas nao permitem elementos repetidos
+
+# Criando sets
+frutas_set = {"maca", "banana", "laranja", "uva"}
+numeros_set = {1, 2, 3, 4, 5}
+set_vazio = set()
+
+print("=== Sets em Python ===")
+print(f"Set de frutas: {frutas_set}")
+print(f"Set de numeros: {numeros_set}")
+
+# Adicionando elementos
+frutas_set.add("manga")
+print(f"Apos adicionar manga: {frutas_set}")
+
+# Tentando adicionar elemento duplicado (nao tera efeito)
+frutas_set.add("maca")
+print(f"Tentando adicionar maca novamente: {frutas_set}")
+
+# Removendo elementos
+frutas_set.remove("banana")  # remove() gera erro se elemento nao existir
+print(f"Apos remover banana: {frutas_set}")
+
+frutas_set.discard("kiwi")  # discard() nao gera erro se elemento nao existir
+print(f"Tentando remover kiwi (nao existe): {frutas_set}")
+
+# Operacoes com sets
+set1 = {1, 2, 3, 4, 5}
+set2 = {4, 5, 6, 7, 8}
+
+# Uniao (elementos que estao em qualquer um dos sets)
+uniao = set1.union(set2)
+print(f"\nUniao de {set1} e {set2}: {uniao}")
+
+# Intersecao (elementos que estao em ambos os sets)
+intersecao = set1.intersection(set2)
+print(f"Intersecao: {intersecao}")
+
+# Diferenca (elementos que estao no primeiro mas nao no segundo)
+diferenca = set1.difference(set2)
+print(f"Diferenca (set1 - set2): {diferenca}")
+
+# Diferenca simetrica (elementos que estao em um ou outro, mas nao em ambos)
+diff_simetrica = set1.symmetric_difference(set2)
+print(f"Diferenca simetrica: {diff_simetrica}")
+
+# Verificando se um elemento esta no set
+print(f"\n3 esta em set1? {3 in set1}")
+print(f"10 esta em set1? {10 in set1}")
+
+# Convertendo lista com duplicatas em set (remove duplicatas)
+lista_com_duplicatas = [1, 2, 2, 3, 3, 3, 4, 5, 5]
+set_sem_duplicatas = set(lista_com_duplicatas)
+print(f"\nLista original: {lista_com_duplicatas}")
+print(f"Set sem duplicatas: {set_sem_duplicatas}")
+
+# Exemplo pratico: sistema de tags
+class SistemaTags:
+    def __init__(self):
+        self.tags_disponiveis = {"python", "programacao", "web", "dados", "ia", "mobile"}
+        self.tags_usuario = set()
+    
+    def adicionar_tag(self, tag):
+        tag = tag.lower()
+        if tag in self.tags_disponiveis:
+            self.tags_usuario.add(tag)
+            print(f"Tag '{tag}' adicionada!")
+        else:
+            print(f"Tag '{tag}' nao esta disponivel")
+    
+    def remover_tag(self, tag):
+        tag = tag.lower()
+        self.tags_usuario.discard(tag)
+        print(f"Tag '{tag}' removida!")
+    
+    def mostrar_tags(self):
+        print(f"Suas tags: {self.tags_usuario}")
+    
+    def sugerir_tags(self):
+        sugestoes = self.tags_disponiveis - self.tags_usuario
+        print(f"Tags sugeridas: {sugestoes}")
+
+# Testando sistema de tags
+sistema = SistemaTags()
+sistema.adicionar_tag("python")
+sistema.adicionar_tag("web")
+sistema.adicionar_tag("java")  # nao disponivel
+sistema.mostrar_tags()
+sistema.sugerir_tags()
+sistema.remover_tag("python")
+sistema.mostrar_tags()
+
+# Aula 35: Collections Counter
+from collections import Counter
+
+# Counter é uma subclasse de dict para contar objetos hashable
+print("\n=== Collections Counter ===")
+
+# Contando caracteres em uma string
+texto = "python programming"
+contador_chars = Counter(texto)
+print(f"Caracteres em '{texto}': {contador_chars}")
+
+# Contando palavras em uma lista
+palavras = ["python", "java", "python", "javascript", "python", "java"]
+contador_palavras = Counter(palavras)
+print(f"Palavras: {contador_palavras}")
+
+# Contando elementos mais comuns
+print(f"3 palavras mais comuns: {contador_palavras.most_common(3)}")
+
+# Contando números
+numeros = [1, 2, 2, 3, 3, 3, 4, 4, 4, 4]
+contador_nums = Counter(numeros)
+print(f"Numeros: {contador_nums}")
+
+# Operações com Counter
+contador1 = Counter(['a', 'b', 'c', 'a', 'b', 'b'])
+contador2 = Counter(['a', 'b', 'b', 'd', 'd'])
+
+print(f"\nContador 1: {contador1}")
+print(f"Contador 2: {contador2}")
+
+# Soma de contadores
+soma = contador1 + contador2
+print(f"Soma: {soma}")
+
+# Subtração de contadores
+subtracao = contador1 - contador2
+print(f"Subtração: {subtracao}")
+
+# Intersecção (valores mínimos)
+intersecao = contador1 & contador2
+print(f"Intersecção: {intersecao}")
+
+# União (valores máximos)
+uniao = contador1 | contador2
+print(f"União: {uniao}")
+
+# Exemplo prático: análise de texto
+def analisar_texto(texto):
+    # Remove pontuação e converte para minúsculas
+    import string
+    texto_limpo = texto.translate(str.maketrans('', '', string.punctuation)).lower()
+    palavras = texto_limpo.split()
+    
+    contador = Counter(palavras)
+    
+    print(f"\nAnálise do texto:")
+    print(f"Total de palavras: {sum(contador.values())}")
+    print(f"Palavras únicas: {len(contador)}")
+    print(f"Palavras mais comuns:")
+    
+    for palavra, freq in contador.most_common(5):
+        print(f"  {palavra}: {freq}")
+
+# Testando análise de texto
+texto_exemplo = "Python é uma linguagem de programação. Python é fácil de aprender. Programação em Python é divertida."
+analisar_texto(texto_exemplo)
+
+# Exemplo: sistema de votação
+class SistemaVotacao:
+    def __init__(self):
+        self.votos = Counter()
+    
+    def votar(self, candidato):
+        self.votos[candidato] += 1
+        print(f"Voto registrado para {candidato}")
+    
+    def resultado(self):
+        print("\n=== Resultado da Votação ===")
+        total_votos = sum(self.votos.values())
+        print(f"Total de votos: {total_votos}")
+        
+        for candidato, votos in self.votos.most_common():
+            percentual = (votos / total_votos) * 100 if total_votos > 0 else 0
+            print(f"{candidato}: {votos} votos ({percentual:.1f}%)")
+    
+    def vencedor(self):
+        if self.votos:
+            vencedor = self.votos.most_common(1)[0]
+            return vencedor[0]
+        return None
+
+# Testando sistema de votação
+votacao = SistemaVotacao()
+votacao.votar("Ana")
+votacao.votar("Bruno")
+votacao.votar("Ana")
+votacao.votar("Carlos")
+votacao.votar("Ana")
+votacao.votar("Bruno")
+
+votacao.resultado()
+print(f"Vencedor: {votacao.vencedor()}")
+
+# Aula 36: Collections NamedTruple
+from collections import namedtuple
+
+# NamedTuple é uma subclasse de tuple que permite acesso aos elementos por nome
+print("\n=== Collections NamedTuple ===")
+
+# Criando um NamedTuple
+Pessoa = namedtuple('Pessoa', ['nome', 'idade', 'cidade'])
+
+# Criando instâncias
+pessoa1 = Pessoa('Ana', 25, 'São Paulo')
+pessoa2 = Pessoa('Bruno', 30, 'Rio de Janeiro')
+
+print(f"Pessoa 1: {pessoa1}")
+print(f"Nome: {pessoa1.nome}, Idade: {pessoa1.idade}, Cidade: {pessoa1.cidade}")
+
+# Acessando por índice (como tuple normal)
+print(f"Primeiro elemento: {pessoa1[0]}")
+
+# NamedTuple é imutável
+try:
+    pessoa1.nome = "Maria"  # Isso gerará erro
+except AttributeError as e:
+    print(f"Erro: {e}")
+
+# Exemplo prático: coordenadas
+Ponto = namedtuple('Ponto', ['x', 'y'])
+
+ponto1 = Ponto(10, 20)
+ponto2 = Ponto(30, 40)
+
+def calcular_distancia(p1, p2):
+    import math
+    return math.sqrt((p2.x - p1.x)**2 + (p2.y - p1.y)**2)
+
+distancia = calcular_distancia(ponto1, ponto2)
+print(f"\nDistância entre {ponto1} e {ponto2}: {distancia:.2f}")
+
+# Exemplo: dados de funcionário
+Funcionario = namedtuple('Funcionario', ['nome', 'cargo', 'salario', 'departamento'])
+
+funcionarios = [
+    Funcionario('Alice', 'Desenvolvedora', 8000, 'TI'),
+    Funcionario('Bob', 'Analista', 6000, 'TI'),
+    Funcionario('Carol', 'Gerente', 12000, 'Vendas'),
+    Funcionario('David', 'Designer', 7000, 'Marketing')
+]
+
+print("\n=== Lista de Funcionários ===")
+for func in funcionarios:
+    print(f"{func.nome} - {func.cargo} - R${func.salario} - {func.departamento}")
+
+# Filtrando funcionários por departamento
+funcionarios_ti = [f for f in funcionarios if f.departamento == 'TI']
+print(f"\nFuncionários de TI: {len(funcionarios_ti)}")
+
+# Calculando média salarial
+media_salarial = sum(f.salario for f in funcionarios) / len(funcionarios)
+print(f"Média salarial: R${media_salarial:.2f}")
+
+# Método _replace para criar nova instância com valores alterados
+funcionario_promovido = funcionarios[0]._replace(cargo='Desenvolvedora Senior', salario=10000)
+print(f"\nPromoção: {funcionario_promovido}")
+
+# Convertendo para dicionário
+dict_funcionario = funcionarios[0]._asdict()
+print(f"Como dicionário: {dict_funcionario}")
+
+# Exemplo: sistema de produtos
+Produto = namedtuple('Produto', ['codigo', 'nome', 'preco', 'categoria', 'estoque'])
+
+produtos = [
+    Produto('P001', 'Notebook', 2500.00, 'Eletrônicos', 10),
+    Produto('P002', 'Mouse', 50.00, 'Eletrônicos', 100),
+    Produto('P003', 'Livro Python', 80.00, 'Livros', 25),
+    Produto('P004', 'Cadeira', 300.00, 'Móveis', 15)
+]
+
+def buscar_produto(codigo):
+    for produto in produtos:
+        if produto.codigo == codigo:
+            return produto
+    return None
+
+def produtos_por_categoria(categoria):
+    return [p for p in produtos if p.categoria == categoria]
+
+def valor_total_estoque():
+    return sum(p.preco * p.estoque for p in produtos)
+
+# Testando sistema de produtos
+produto_encontrado = buscar_produto('P001')
+if produto_encontrado:
+    print(f"\nProduto encontrado: {produto_encontrado.nome} - R${produto_encontrado.preco}")
+
+eletronicos = produtos_por_categoria('Eletrônicos')
+print(f"Eletrônicos em estoque: {len(eletronicos)}")
+
+valor_total = valor_total_estoque()
+print(f"Valor total do estoque: R${valor_total:.2f}")
