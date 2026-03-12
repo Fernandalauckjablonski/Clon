@@ -245,3 +245,107 @@ print(expoente(5, 2))  # 5^2 = 25
 for i in range(3):
     for j in range(2):
         print(f"i={i}, j={j}")
+
+# Aula 23: Criptografador em python
+def criptografar(mensagem, chave):
+    resultado = ""
+    for char in mensagem:
+        if char.isalpha():
+            # Determina se é maiúscula ou minúscula
+            if char.isupper():
+                # Para maiúsculas (A-Z)
+                resultado += chr((ord(char) - ord('A') + chave) % 26 + ord('A'))
+            else:
+                # Para minúsculas (a-z)
+                resultado += chr((ord(char) - ord('a') + chave) % 26 + ord('a'))
+        else:
+            # Mantém caracteres que não são letras
+            resultado += char
+    return resultado
+
+def descriptografar(mensagem, chave):
+    return criptografar(mensagem, -chave)
+
+# Exemplo de uso
+mensagem_original = "Hello World!"
+chave_secreta = 3
+
+mensagem_criptografada = criptografar(mensagem_original, chave_secreta)
+print(f"Mensagem original: {mensagem_original}")
+print(f"Mensagem criptografada: {mensagem_criptografada}")
+
+mensagem_descriptografada = descriptografar(mensagem_criptografada, chave_secreta)
+print(f"Mensagem descriptografada: {mensagem_descriptografada}")
+
+# Programa interativo
+while True:
+    opcao = input("\nEscolha uma opção:\n1 - Criptografar\n2 - Descriptografar\n3 - Sair\nOpção: ")
+    
+    if opcao == "1":
+        texto = input("Digite o texto para criptografar: ")
+        chave = int(input("Digite a chave (número): "))
+        resultado = criptografar(texto, chave)
+        print(f"Texto criptografado: {resultado}")
+    
+    elif opcao == "2":
+        texto = input("Digite o texto para descriptografar: ")
+        chave = int(input("Digite a chave (número): "))
+        resultado = descriptografar(texto, chave)
+        print(f"Texto descriptografado: {resultado}")
+    
+    elif opcao == "3":
+        print("Programa encerrado!")
+        break
+    
+    else:
+        print("Opção inválida! Tente novamente.")
+
+# Aula 24: Listas bidimensionais em python 
+## estruturas de dados que armazenam dados em linhas e colunas
+matriz = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+# Acessando elementos da matriz
+print(matriz[0][1])  # elemento da linha 0, coluna 1 = 2
+print(matriz[2][0])  # elemento da linha 2, coluna 0 = 7
+
+# Percorrendo uma matriz com loops aninhados
+print("Matriz completa:")
+for linha in matriz:
+    for elemento in linha:
+        print(elemento, end=" ")
+    print()  # quebra de linha após cada linha da matriz
+
+# Exemplo prático: notas de alunos
+notas_alunos = [
+    ["Ana", 8.5, 9.0, 7.5],
+    ["Bruno", 7.0, 8.0, 9.5],
+    ["Carlos", 9.0, 8.5, 8.0]
+]
+
+print("\nNotas dos alunos:")
+for aluno in notas_alunos:
+    nome = aluno[0]
+    nota1 = aluno[1]
+    nota2 = aluno[2]
+    nota3 = aluno[3]
+    media = (nota1 + nota2 + nota3) / 3
+    print(f"{nome}: {nota1}, {nota2}, {nota3} - Média: {media:.2f}")
+
+# Criando uma matriz vazia e preenchendo
+linhas = 3
+colunas = 4
+matriz_vazia = []
+
+for i in range(linhas):
+    linha = []
+    for j in range(colunas):
+        linha.append(0)
+    matriz_vazia.append(linha)
+
+print("\nMatriz 3x4 preenchida com zeros:")
+for linha in matriz_vazia:
+    print(linha)
