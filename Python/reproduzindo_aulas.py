@@ -13,12 +13,12 @@ print("mas nao gosta de ter" + idade + "anos.")
 
 # Aula 5:
 print("Fernanda\nJablonski")
-# a.lower = tudo em minusculo
-# a.upper = tudo minusculo
-# leng(a) = caracteres
-# a[0] = mostrar primeiro caracter
-# a.index("") = saber em que local esta a letra especifica
-# a.replace("", "") = trocar palavras
+## a.lower = tudo em minusculo
+## a.upper = tudo minusculo
+## leng(a) = caracteres
+## a[0] = mostrar primeiro caracter
+## a.index("") = saber em que local esta a letra especifica
+## a.replace("", "") = trocar palavras
 
 # Aula 6: Aritmetica Basica
 print(3 + 4)
@@ -37,7 +37,6 @@ print(round(3.7)) # arredonda para o mais proximo
 print(sqrt(36)) # raiz quadrada
 
 # Aula 7: Interagindo com o usuario (input)
-
 nome = input("Qual seu nome? ") 
 idade = input("Qual sua idade? ") 
 peso = input("Qual seu peso? ") 
@@ -56,7 +55,7 @@ conta = input()
 
 if conta == soma:
     print(som)
-if conta == subitracao:
+if conta == subtracao:
     print(sub)
 if conta == vezes:
     print(vez)
@@ -67,5 +66,17 @@ else:
 
 # Aula 9: Listas
 frutas = ["Uva", "Abacaxi", "Maca"]
-
+frutas[1] = Laranja # subistitui o item 2 pelo novo nome
+frutas2 = frutas.copy
 lista_misturada = ["Uva", 45, True]
+## variavel.extend(2variavel) = adicionar uma lista dentro da outra
+
+# Aula 10: Tuplas
+## imutavel - os valores nao podem ser alterados
+coordenadas = (4, 5, 6)
+
+# Aula 11: Funcoes e Indentacao
+## codigos que juntamos num mesmo comando
+def digaOi():
+    print("Oi!")
+digaOi() # precisamos chamar a funcao para ela rodar
