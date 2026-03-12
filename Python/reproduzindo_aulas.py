@@ -728,6 +728,61 @@ def fazer_backup():
 
 fazer_backup()
 
+# Gerenciador Pip
+## permite instalar, atualizar e remover pacotes Python
+## pip install nome_do_pacote - instala um pacote
+## pip uninstall nome_do_pacote - remove um pacote
+## pip list - lista pacotes instalados
+## pip show nome_do_pacote - mostra informacoes sobre um pacote
+## pip freeze - lista pacotes com versoes (util para requirements.txt)
+## pip install -r requirements.txt - instala pacotes de um arquivo
+
+print("\n=== Gerenciador Pip ===")
+print("Comandos uteis do pip:")
+print("pip install pacote - instala um pacote")
+print("pip uninstall pacote - remove um pacote")
+print("pip list - lista pacotes instalados")
+print("pip show pacote - informacoes do pacote")
+print("pip freeze - lista com versoes")
+print("pip install -r requirements.txt - instala de arquivo")
+
+# Exemplo de como verificar se um pacote esta instalado
+def verificar_pacote(nome_pacote):
+    try:
+        __import__(nome_pacote)
+        print(f"Pacote '{nome_pacote}' esta instalado")
+        return True
+    except ImportError:
+        print(f"Pacote '{nome_pacote}' NAO esta instalado")
+        return False
+
+# Verificando alguns pacotes comuns
+pacotes_comuns = ['requests', 'numpy', 'pandas', 'matplotlib']
+for pacote in pacotes_comuns:
+    verificar_pacote(pacote)
+
+# Exemplo de requirements.txt
+requirements_exemplo = """
+requests==2.25.1
+numpy==1.21.0
+pandas==1.3.0
+matplotlib==3.4.2
+flask==1.1.1
+"""
+
+print(f"\nExemplo de requirements.txt:")
+print(requirements_exemplo)
+
+# Simulando instalacao de pacote (apenas demonstrativo)
+def simular_instalacao(pacote):
+    print(f"Simulando: pip install {pacote}")
+    print(f"Collecting {pacote}...")
+    print(f"Installing collected packages: {pacote}")
+    print(f"Successfully installed {pacote}")
+
+simular_instalacao("requests")
+
+
 # Aula 33: Classes e objetos em python 
 ## programacao orientada a objetos (POO)
 ## permite criar objetos que contem dados (atributos) e funcoes (metodos)
@@ -1103,7 +1158,7 @@ print(f"\nDistância entre {ponto1} e {ponto2}: {distancia:.2f}")
 Funcionario = namedtuple('Funcionario', ['nome', 'cargo', 'salario', 'departamento'])
 
 funcionarios = [
-    Funcionario('Alice', 'Desenvolvedora', 8000, 'TI'),
+    Funcionario('Roberta', 'Desenvolvedora', 8000, 'TI'),
     Funcionario('Bob', 'Analista', 6000, 'TI'),
     Funcionario('Carol', 'Gerente', 12000, 'Vendas'),
     Funcionario('David', 'Designer', 7000, 'Marketing')
