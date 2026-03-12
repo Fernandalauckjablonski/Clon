@@ -104,3 +104,6 @@ else:
     print("Estou dormindo")
 
 # Aula 14: Operadores no python
+## operadores aritmeticos: +, -, *, /, //, %, **
+## operadores de comparacao: ==, !=, <, >, <=, >=
+## operadores logicos: and, or, not
