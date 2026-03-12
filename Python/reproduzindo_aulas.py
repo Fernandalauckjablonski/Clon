@@ -51,15 +51,16 @@ sub = n1 - n2
 vez = n1*n2
 div = n1/n2
 
+
 conta = input()
 
 if conta == soma:
     print(som)
-if conta == subtracao:
+elif conta == subtracao:
     print(sub)
-if conta == vezes:
+elif conta == vezes:
     print(vez)
-if conta == divisao:
+elif conta == divisao:
     print(div)
 else: 
     print("Nao foi possivel realizar a operacao\nPor favor, tente novamente")
@@ -119,5 +120,128 @@ def max_num(num1, num2, num3):
         return num3
 print(max_num(11, 11.5, 5))
 
-## Aula 16: Calculadora melhorada
-# (ja fiz na aula 8)
+# Aula 16: Calculadora aprimorada
+## (ja fiz na aula 8)
+
+# Aula 17: Dicionarios em python
+## estruturas de dados com referencias
+meses = {
+    1: "Janeiro",
+    2: "Fevereiro", 
+    3: "Marco",
+    4: "Abril",
+    5: "Maio",
+    6: "Junho",
+    7: "Julho",
+    8: "Agosto",
+    9: "Setembro",
+    10: "Outubro",
+    11: "Novembro",
+    12: "Dezembro"
+}
+
+print(meses[3])
+print(meses.get(15, "Chave nao encontrada"))
+
+# Aula 18: Loops while
+## executa um bloco de codigo enquanto uma condicao for verdadeira
+i = 1
+while i <= 5:
+    print(i)
+    i += 1
+
+print("Fim do loop")
+
+# exemplo com input do usuario
+resposta = ""
+while resposta != "sair":
+    resposta = input("Digite 'sair' para terminar: ")
+    if resposta != "sair":
+        print("Voce digitou:", resposta)
+
+print("Programa encerrado!")
+
+# Aula 19: Jogo usando while
+palavra_secreta = "python"
+palavra_adivinhada = ["_"] * len(palavra_secreta)
+tentativas = 6
+letras_tentadas = []
+
+print("Bem-vindo ao jogo da forca!")
+print("Palavra:", " ".join(palavra_adivinhada))
+
+while tentativas > 0 and "_" in palavra_adivinhada:
+    print(f"\nTentativas restantes: {tentativas}")
+    print("Letras já tentadas:", ", ".join(letras_tentadas))
+    
+    letra = input("Digite uma letra: ").lower()
+    
+    if letra in letras_tentadas:
+        print("Você já tentou essa letra!")
+        continue
+    
+    letras_tentadas.append(letra)
+    
+    if letra in palavra_secreta:
+        print("Acertou!")
+        for i in range(len(palavra_secreta)):
+            if palavra_secreta[i] == letra:
+                palavra_adivinhada[i] = letra
+    else:
+        print("Errou!")
+        tentativas -= 1
+    
+    print("Palavra:", " ".join(palavra_adivinhada))
+
+if "_" not in palavra_adivinhada:
+    print("\nParabéns! Você ganhou!")
+else:
+    print(f"\nVocê perdeu! A palavra era: {palavra_secreta}")
+
+# Aula 20 e 21: Loops for
+## executa um bloco de codigo para cada item em uma sequencia
+frutas = ["maca", "banana", "laranja", "uva"]
+
+for fruta in frutas:
+    print(fruta)
+
+# loop for com range
+for i in range(5):
+    print(i)
+
+# loop for com range personalizado
+for i in range(2, 8):
+    print(i)
+
+# loop for com range e step
+for i in range(0, 10, 2):
+    print(i)
+
+# loop for com strings
+nome = "Python"
+for letra in nome:
+    print(letra)
+
+# loop for com dicionarios
+pessoa = {"nome": "Ana", "idade": 25, "cidade": "São Paulo"}
+for chave in pessoa:
+    print(f"{chave}: {pessoa[chave]}")
+
+# usando items() para pegar chave e valor
+for chave, valor in pessoa.items():
+    print(f"{chave}: {valor}")
+
+# Aula 22: Funcao expoente
+def expoente(base, exp):
+    resultado = 1
+    for i in range(exp):
+        resultado *= base
+    return resultado
+
+print(expoente(2, 3))  # 2^3 = 8
+print(expoente(5, 2))  # 5^2 = 25
+
+# exemplo com loop for aninhado
+for i in range(3):
+    for j in range(2):
+        print(f"i={i}, j={j}")
