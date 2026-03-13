@@ -21,7 +21,7 @@ Dimensao de Programacao - semana 2 e 3
 
                     nao foi possivel realizar o curso, pois precisa pagar. Fiz outro ao inves.
     
-    - Aula Flasck e reproduzir exemplos
+    - Aula Flasck e reproduzir exemplos _ (5/12)
 - Python + Criptografia
     - Exercicios Cryptopals
 
@@ -42,6 +42,6 @@ Dimensao IA - semana 4
     - Pratica
 
 Dimensao Academica - semana 4
-- Como ler artugos academicos
+- Como ler artigos academicos
     - Ler artigos
     - Exercicio: esolher um artigo, responder perguntas.
