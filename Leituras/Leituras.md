@@ -1,6 +1,6 @@
 - [A GitHub Issue Title Compromised 4,000 Developer Machines ](https://grith.ai/blog/clinejection-when-your-ai-tool-installs-another) _ OK
 
-- [AI And The Ship of Theseus ](https://lucumr.pocoo.org/2026/3/5/theseus/) 
+- [AI And The Ship of Theseus ](https://lucumr.pocoo.org/2026/3/5/theseus/) _ OK
 
 - [Filesystems are having a moment](https://madalitso.me/notes/why-everyone-is-talking-about-filesystems/)
 
