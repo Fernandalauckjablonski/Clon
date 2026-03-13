@@ -921,6 +921,11 @@ meu_carro.info()
 # Aula 34: Sets
 ## estruturas de dados que armazenam elementos unicos (sem duplicatas)
 ## sao mutaveis mas nao permitem elementos repetidos
+## lista.append = adicionar ao final da lista
+## del lista [:] = limpar itens da lista
+## lista.count("") = diz quantas vezes algum item especifico aparece
+## lista.clear[] = limpar itens da lista
+
 
 # Criando sets
 frutas_set = {"maca", "banana", "laranja", "uva"}
@@ -1116,7 +1121,7 @@ votacao.votar("Bruno")
 votacao.resultado()
 print(f"Vencedor: {votacao.vencedor()}")
 
-# Aula 36: Collections NamedTruple
+# Aula 36 e 37: Collections NamedTruple
 from collections import namedtuple
 
 # NamedTuple é uma subclasse de tuple que permite acesso aos elementos por nome
