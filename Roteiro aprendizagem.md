@@ -43,5 +43,5 @@ Dimensao IA - semana 4
 
 Dimensao Academica - semana 4
 - Como ler artigos academicos
-    - Ler artigos
+    - Ler artigos _ OK (2/2)
     - Exercicio: esolher um artigo, responder perguntas.
