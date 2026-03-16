@@ -9,7 +9,7 @@ Conceitos Basicos - OK
           1. https://drive.google.com/file/d/1MvgIBejivYdUGKymREoDp08mp6Tc9R38/view?usp=sharing
           2. https://drive.google.com/file/d/1KdHeoguDEh3Oe5A9vpZoYctkxbo6Hdm4/view?usp=sharinghttps://drive.google.com/file/d/1KdHeoguDEh3Oe5A9vpZoYctkxbo6Hdm4/view?usp=sharing
       
-Dimensao de Programacao - semana 2 e 3
+Dimensao de Programacao - OK
 - GIT
     - Assistir aulas _ OK (8/8)
 - Docker + Python
@@ -29,8 +29,8 @@ Dimensao de Programacao - semana 2 e 3
                     voltando nos arquivos durante a aula, o que confunde quem esta aprendendo 
                     e faz com que os videos tenham duracao maior.
 
-- Python + Criptografia
-    - Exercicios Cryptopals
+- Python + Criptografia _
+    - Exercicios Cryptopals _
 
 Dimensao de Identidade - semana 3 
 - OAuth 2.0 + OIDC + Keycloack
@@ -48,7 +48,7 @@ Dimensao IA - semana 4
     - Assistir video
     - Pratica
 
-Dimensao Academica - semana 4
+Dimensao Academica - OK
 - Como ler artigos academicos
     - Ler artigos _ OK (2/2)
     - Exercicio: esolher um artigo, responder perguntas.
