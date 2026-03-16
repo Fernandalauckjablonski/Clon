@@ -21,7 +21,7 @@ Dimensao de Programacao - semana 2 e 3
 
                     nao foi possivel realizar o curso, pois precisa pagar. Fiz outro ao inves.
     
-    - Aula Flasck e reproduzir exemplos _ (8/12)
+    - Aula Flasck e reproduzir exemplos _ OK (12/12)
 
 
                     observacoes: nao gostei muito. Nas aulas, ha muitas pastas e arquivos sendo criados 
