@@ -22,6 +22,8 @@ Dimensao de Programacao - semana 2 e 3
                     nao foi possivel realizar o curso, pois precisa pagar. Fiz outro ao inves.
     
     - Aula Flasck e reproduzir exemplos _ (8/12)
+
+    
                     observacoes: nao gostei muito. Nas aulas, ha muitas pastas e arquivos sendo criados e a moca do video se perde varias vezes, digita coisas erradas e tem que ficar voltando nos arquivos durante a aula, o que confunde quem esta aprendendo e faz com que os videos tenham duracao maior.
 
 - Python + Criptografia
