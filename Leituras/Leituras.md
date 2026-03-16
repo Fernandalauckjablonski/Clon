@@ -2,9 +2,9 @@
 
 - [AI And The Ship of Theseus ](https://lucumr.pocoo.org/2026/3/5/theseus/) _ OK
 
-- [Filesystems are having a moment](https://madalitso.me/notes/why-everyone-is-talking-about-filesystems/)
+- [Filesystems are having a moment](https://madalitso.me/notes/why-everyone-is-talking-about-filesystems/) _ OK
 
-- [How to win a best paper award](https://nicholas.carlini.com/writing/2026/how-to-win-a-best-paper-award.html)
+- [How to win a best paper award](https://nicholas.carlini.com/writing/2026/how-to-win-a-best-paper-award.html) _ OK
 
 - [Key Cybver Security Statistics for 2026](https://www.sentinelone.com/cybersecurity-101/cybersecurity/cyber-security-statistics/)
 
