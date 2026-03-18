@@ -53,6 +53,8 @@ Dimensao Academica - OK
     - Ler artigos _ OK (2/2)
     - Exercicio: esolher um artigo, responder perguntas _ OK
 
+        [BeCaptCha:](https://gitlab.com/Fernandalauckjablonski/Projeto-MOCIA/-/blob/53b440a609cb4af701d2a51883dc07246dab8b2b/Leituras/Artigos/BeCapchat.pdf)
+
                 a) Problema: CAPTCHAs atuais estão sendo burlados, principalmente no mobile.
                 b) Solução: detectar bots analisando comportamento humano via sensores (eles 
                 criaram bots inteligentes que imitam quase perfeitamente o comportamento 
