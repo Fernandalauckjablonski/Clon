@@ -51,4 +51,11 @@ Dimensao IA - semana 4
 Dimensao Academica - OK
 - Como ler artigos academicos
     - Ler artigos _ OK (2/2)
-    - Exercicio: esolher um artigo, responder perguntas.
+    - Exercicio: esolher um artigo, responder perguntas _ OK
+
+                a) Problema: CAPTCHAs atuais estão sendo burlados, principalmente no mobile.
+                b) Solução: detectar bots analisando comportamento humano via sensores (eles 
+                criaram bots inteligentes que imitam quase perfeitamente o comportamento 
+                humano e usaram esses como base ara definir).
+                c) Resultados: alta precisão (acima de 90%) com múltiplos sensores.
+                d) Limitações: dificuldade com bots desconhecidos, dependência de dados e questões de privacidade
