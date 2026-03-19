@@ -13,7 +13,7 @@ Dimensao de Programacao - OK
 - GIT
     - Assistir aulas _ OK (8/8)
 - Docker + Python
-    - Ler e reproduzir no Git Lab _ (1/3)
+    - Ler e reproduzir no Git Lab _ OK (3/3)
     - Ler e reproduzir no Git Lab _ OK (3/3) - [pasta Docker + Python](https://gitlab.com/Fernandalauckjablonski/Projeto-MOCIA/-/tree/a174b173f7dce6a9e0e5e25ef06d2c479ca0230a/Docker%20+%20Python)
 - Programacao Python
     - Aula Python 3 _ OK (39/39) - [reproducao da aula](https://gitlab.com/Fernandalauckjablonski/Projeto-MOCIA/-/blob/8385da0939c44ab4957201501cfeebbe776e5bcc/Python/reproduzindo_aulas.py)
