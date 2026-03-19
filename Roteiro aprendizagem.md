@@ -9,19 +9,31 @@ Conceitos Basicos - OK
           1. https://drive.google.com/file/d/1MvgIBejivYdUGKymREoDp08mp6Tc9R38/view?usp=sharing
           2. https://drive.google.com/file/d/1KdHeoguDEh3Oe5A9vpZoYctkxbo6Hdm4/view?usp=sharinghttps://drive.google.com/file/d/1KdHeoguDEh3Oe5A9vpZoYctkxbo6Hdm4/view?usp=sharing
       
-Dimensao de Programacao - semana 2 e 3
+Dimensao de Programacao - OK
 - GIT
     - Assistir aulas _ OK (8/8)
 - Docker + Python
     - Ler e reproduzir no Git Lab _ (1/3)
+    - Ler e reproduzir no Git Lab _ OK (3/3) - [pasta Docker + Python](https://gitlab.com/Fernandalauckjablonski/Projeto-MOCIA/-/tree/a174b173f7dce6a9e0e5e25ef06d2c479ca0230a/Docker%20+%20Python)
 - Programacao Python
-    - Aula Python 3
-    - Exercicios Python 3
-    - Aula Flasck e reproduzir exemplos
-- Python + Criptografia
-    - Exercicios Cryptopals
+    - Aula Python 3 _ OK (39/39) - [reproducao da aula](https://gitlab.com/Fernandalauckjablonski/Projeto-MOCIA/-/blob/8385da0939c44ab4957201501cfeebbe776e5bcc/Python/reproduzindo_aulas.py)
+    - Exercicios Python 3 _ OK 
+    
 
-Dimensao de Identidade - semana 4 
+                    nao foi possivel realizar o curso, pois precisa pagar. Fiz outro ao inves.
+    
+    - Aula Flasck e reproduzir exemplos _ OK (12/12)
+
+
+                    observacoes: nao gostei muito. Nas aulas, ha muitas pastas e arquivos sendo criados 
+                    e a moca do video se perde varias vezes, digita coisas erradas e tem que ficar 
+                    voltando nos arquivos durante a aula, o que confunde quem esta aprendendo 
+                    e faz com que os videos tenham duracao maior.
+
+- Python + Criptografia _
+    - Exercicios Cryptopals _
+
+Dimensao de Identidade - semana 3 
 - OAuth 2.0 + OIDC + Keycloack
     - Aulas 8-10
     - Assistir apresentacao
@@ -29,7 +41,7 @@ Dimensao de Identidade - semana 4
 - OpenID Federation
     - Assistir treinamento
 
-Dimensao IA - semana 5
+Dimensao IA - semana 4
 - Agentes de IA
     - Assistir video
     - Ler materiais (1,2,3)
@@ -37,7 +49,16 @@ Dimensao IA - semana 5
     - Assistir video
     - Pratica
 
-Dimensao Academica - semana 6
-- Como ler artugos academicos
-    - Ler artigos
-    - Exercicio: esolher um artigo, responder perguntas.
+Dimensao Academica - OK
+- Como ler artigos academicos
+    - Ler artigos _ OK (2/2)
+    - Exercicio: esolher um artigo, responder perguntas _ OK
+
+        [BeCaptCha:](https://gitlab.com/Fernandalauckjablonski/Projeto-MOCIA/-/blob/53b440a609cb4af701d2a51883dc07246dab8b2b/Leituras/Artigos/BeCapchat.pdf)
+
+                a) Problema: CAPTCHAs atuais estão sendo burlados, principalmente no mobile.
+                b) Solução: detectar bots analisando comportamento humano via sensores (eles 
+                criaram bots inteligentes que imitam quase perfeitamente o comportamento 
+                humano e usaram esses como base ara definir).
+                c) Resultados: alta precisão (acima de 90%) com múltiplos sensores.
+                d) Limitações: dificuldade com bots desconhecidos, dependência de dados e questões de privacidade
