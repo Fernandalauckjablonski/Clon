@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>BeCaptcha Web</title>
+    <style>
+        body { font-family: Arial; text-align: center; margin-top: 40px; }
+        #area {
+            width: 300px;
+            height: 400px;
+            background: #eee;
+            border: 2px dashed #333;
+            margin: auto;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+        #result {
+            margin-top: 20px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Faça um swipe na área abaixo</h2>
+<div id="area"></div>
+
+<div id="result">Aguardando gesto...</div>
+
+<script>
+let touchData = [];
+let accelData = [];
+let mouseDown = false;
+
+const area = document.getElementById("area");
+
+// -----------------------------
+// TOUCH EVENTS (CELULAR)
+// -----------------------------
+area.addEventListener("touchstart", (ev) => {
+    const t = ev.touches[0];
+    touchData.push([t.clientX, t.clientY, Date.now()]);
+});
+
+area.addEventListener("touchmove", (ev) => {
+    const t = ev.touches[0];
+    touchData.push([t.clientX, t.clientY, Date.now()]);
+});
+
+area.addEventListener("touchend", () => {
+    enviar();
+});
+
+// -----------------------------
+// MOUSE EVENTS (PC)
+// -----------------------------
+area.addEventListener("mousedown", (ev) => {
+    mouseDown = true;
+    touchData.push([ev.clientX, ev.clientY, Date.now()]);
+});
+
+area.addEventListener("mousemove", (ev) => {
+    if (mouseDown) {
+        touchData.push([ev.clientX, ev.clientY, Date.now()]);
+    }
+});
+
+window.addEventListener("mouseup", () => {
+    if (mouseDown) {
+        mouseDown = false;
+        enviar();
+    }
+});
+
+// -----------------------------
+// ACELERÔMETRO (CELULAR)
+// -----------------------------
+window.addEventListener("devicemotion", (ev) => {
+    accelData.push([
+        ev.acceleration.x || 0,
+        ev.acceleration.y || 0,
+        ev.acceleration.z || 0,
+        Date.now()
+    ]);
+});
+
+// -----------------------------
+// ENVIAR AO SERVIDOR
+// -----------------------------
+async function enviar() {
+
+    const url = "http://127.0.0.1:8000/classificar";
+
+    document.getElementById("result").innerText = "Enviando dados...";
+
+    const payload = {
+        touch: touchData,
+        accel: accelData
+    };
+
+    try {
+        const resp = await fetch(url, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+        });
+
+        const out = await resp.text();
+        document.getElementById("result").innerText = "Resultado: " + out;
+    } catch (e) {
+        document.getElementById("result").innerText = "Erro ao enviar: " + e;
+    }
+
+    // limpa buffers
+    touchData = [];
+    accelData = [];
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>BeCaptcha Web</title>
+    <style>
+        body { font-family: Arial; text-align: center; margin-top: 40px; }
+        #area {
+            width: 300px;
+            height: 400px;
+            background: #eee;
+            border: 2px dashed #333;
+            margin: auto;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+        #result {
+            margin-top: 20px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Faça um swipe na área abaixo</h2>
+<div id="area"></div>
+
+<div id="result">Aguardando gesto...</div>
+
+<script>
+let touchData = [];
+let accelData = [];
+let mouseDown = false;
+
+const area = document.getElementById("area");
+
+// -----------------------------
+// TOUCH EVENTS (CELULAR)
+// -----------------------------
+area.addEventListener("touchstart", (ev) => {
+    const t = ev.touches[0];
+    touchData.push([t.clientX, t.clientY, Date.now()]);
+});
+
+area.addEventListener("touchmove", (ev) => {
+    const t = ev.touches[0];
+    touchData.push([t.clientX, t.clientY, Date.now()]);
+});
+
+area.addEventListener("touchend", () => {
+    enviar();
+});
+
+// -----------------------------
+// MOUSE EVENTS (PC)
+// -----------------------------
+area.addEventListener("mousedown", (ev) => {
+    mouseDown = true;
+    touchData.push([ev.clientX, ev.clientY, Date.now()]);
+});
+
+area.addEventListener("mousemove", (ev) => {
+    if (mouseDown) {
+        touchData.push([ev.clientX, ev.clientY, Date.now()]);
+    }
+});
+
+window.addEventListener("mouseup", () => {
+    if (mouseDown) {
+        mouseDown = false;
+        enviar();
+    }
+});
+
+// -----------------------------
+// ACELERÔMETRO (CELULAR)
+// -----------------------------
+window.addEventListener("devicemotion", (ev) => {
+    accelData.push([
+        ev.acceleration.x || 0,
+        ev.acceleration.y || 0,
+        ev.acceleration.z || 0,
+        Date.now()
+    ]);
+});
+
+// -----------------------------
+// ENVIAR AO SERVIDOR
+// -----------------------------
+async function enviar() {
+
+    const url = "http://127.0.0.1:8000/classificar";
+
+    document.getElementById("result").innerText = "Enviando dados...";
+
+    const payload = {
+        touch: touchData,
+        accel: accelData
+    };
+
+    try {
+        const resp = await fetch(url, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+        });
+
+        const out = await resp.text();
+        document.getElementById("result").innerText = "Resultado: " + out;
+    } catch (e) {
+        document.getElementById("result").innerText = "Erro ao enviar: " + e;
+    }
+
+    // limpa buffers
+    touchData = [];
+    accelData = [];
+}
+</script>
+
+</body>
+</html>
