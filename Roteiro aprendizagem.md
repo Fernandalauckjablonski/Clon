@@ -35,7 +35,7 @@ Dimensao de Programacao - OK
 
 Dimensao de Identidade - semana 3 
 - OAuth 2.0 + OIDC + Keycloack
-    - Aulas 8-10 _ (2/3)
+    - Aulas 8-10 _ (3/3)
     - Assistir apresentacao
     - Fazer exercicios
 - OpenID Federation
