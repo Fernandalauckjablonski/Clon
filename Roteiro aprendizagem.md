@@ -30,14 +30,14 @@ Dimensao de Programacao - OK
                     voltando nos arquivos durante a aula, o que confunde quem esta aprendendo 
                     e faz com que os videos tenham duracao maior.
 
-- Python + Criptografia _
+- Python + Criptografia 
     - Exercicios Cryptopals _
 
 Dimensao de Identidade - semana 3 
 - OAuth 2.0 + OIDC + Keycloack
     - Aulas 8-10 _ OK (3/3)
     - Assistir apresentacao
-    - Fazer exercicios
+    - Fazer exercicios _ OK
 - OpenID Federation
     - Assistir treinamento
 
