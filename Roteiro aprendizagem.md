@@ -36,7 +36,7 @@ Dimensao de Programacao - OK
 Dimensao de Identidade - semana 3 
 - OAuth 2.0 + OIDC + Keycloack
     - Aulas 8-10 _ OK (3/3)
-    - Assistir apresentacao
+    - Assistir apresentacao _ OK
     - Fazer exercicios _ (problemas no docker, vou fazer novamente quando vier a maquina nova)
 - OpenID Federation
     - Assistir treinamento
@@ -44,7 +44,7 @@ Dimensao de Identidade - semana 3
 Dimensao IA - semana 4
 - Agentes de IA
     - Assistir video
-    - Ler materiais _ (3/4)
+    - Ler materiais _ (4/4)
 - LM Studio
     - Assistir video
     - Pratica
