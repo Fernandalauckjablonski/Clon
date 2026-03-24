@@ -44,7 +44,7 @@ Dimensao de Identidade - semana 3
 Dimensao IA - semana 4
 - Agentes de IA
     - Assistir video
-    - Ler materiais _ (4/4)
+    - Ler materiais _ OK (4/4)
 - LM Studio
     - Assistir video
     - Pratica
