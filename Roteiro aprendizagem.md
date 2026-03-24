@@ -41,13 +41,13 @@ Dimensao de Identidade - semana 3
 - OpenID Federation
     - Assistir treinamento
 
-Dimensao IA - semana 4
+Dimensao IA - OK
 - Agentes de IA
-    - Assistir video
+    - Assistir video _ OK
     - Ler materiais _ OK (4/4)
 - LM Studio
-    - Assistir video
-    - Pratica
+    - Assistir video _ OK
+    - Pratica _ OK
 
 Dimensao Academica - OK
 - Como ler artigos academicos
