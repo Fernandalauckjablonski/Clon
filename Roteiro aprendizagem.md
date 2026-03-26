@@ -39,7 +39,7 @@ Dimensao de Identidade - semana 3
     - Assistir apresentacao _ OK
     - Fazer exercicios _ (problemas no docker, vou fazer novamente quando vier a maquina nova)
 - OpenID Federation
-    - Assistir treinamento
+    - Assistir treinamento _ (1/3)
 
 Dimensao IA - OK
 - Agentes de IA
