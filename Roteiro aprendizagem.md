@@ -68,3 +68,5 @@ Artigo: Dificuldades no processo de recriacao e aplicacao de programas baseados 
     - Juntar dados
     - Comparar
     - Escrever artigo e disponibilizar codigos
+
+Artigo: Por que a IA nao pode/consegue substituir desenvolvedores/programadores?
