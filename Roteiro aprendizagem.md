@@ -45,9 +45,9 @@ Dimensao IA - OK
 - Agentes de IA
     - Assistir video _ OK
     - Ler materiais _ OK (4/4)
-- LM Studio
+- LM Studio - refazer
     - Assistir video _ OK
-    - Pratica _ OK
+    - Pratica _ OK (Inicio OK, problemas com a continuacao)
 
 Dimensao Academica - OK
 - Como ler artigos academicos
