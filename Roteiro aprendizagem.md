@@ -62,3 +62,9 @@ Dimensao Academica - OK
                 humano e usaram esses como base ara definir).
                 c) Resultados: alta precisão (acima de 90%) com múltiplos sensores.
                 d) Limitações: dificuldade com bots desconhecidos, dependência de dados e questões de privacidade
+
+Artigo: Dificuldades no processo de recriacao e aplicacao de programas baseados em artigos. (BeCaptCHA)
+    - Recriar o GAN
+    - Juntar dados
+    - Comparar
+    - Escrever artigo e disponibilizar codigos
