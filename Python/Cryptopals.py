@@ -48,3 +48,12 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+    
+
+"""
+Single-byte XOR cipher
+"""
+
+def xor_single(data: bytes, key: int) -> bytes:
+    return bytes([b ^ key for b in data])
