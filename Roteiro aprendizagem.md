@@ -31,7 +31,9 @@ Dimensao de Programacao - OK
                     e faz com que os videos tenham duracao maior.
 
 - Python + Criptografia 
-    - Exercicios Cryptopals _ [(utilizei auxilio dessas video aulas)](https://youtube.com/playlist?list=PLbo7mF9MtVAw6AuUSjW-L1cGEPnPvxtN3&si=0EhBCElUXmFsfjs4)
+    - Exercicios Cryptopals _ 1/8 [(utilizei auxilio dessas video aulas)](https://youtube.com/playlist?list=PLbo7mF9MtVAw6AuUSjW-L1cGEPnPvxtN3&si=0EhBCElUXmFsfjs4)
+
+                    acreito que faltaram aulas a respeito da parte de criptografia. Encontrei certa dificuldade em realizar os exercicios sem assistir a nenhuma aula, por isso procurei e utilizei uma playlist que achei muito interessante. Talvez ajude os colegas tambem.
 
 Dimensao de Identidade - semana 3 
 - OAuth 2.0 + OIDC + Keycloack

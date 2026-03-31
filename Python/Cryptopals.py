@@ -1,5 +1,11 @@
-# Convert hex to base64
-iport string
+
+# Set 1: Basics
+
+"""
+Convert hex to base64
+"""
+
+import string
 from base64 import b64encode
 
 
@@ -15,7 +21,28 @@ def main():
     ans = 'SSdtIGtpbGxpbmcgeW91ciBicmFpbiBsaWtlIGEgcG9pc29ub3VzIG11c2hyb29t'
 
     result = hex2b64(hex1)
-    print(f"correct? {an s == result}, rsult: {result}")
+    print(f"correct? {ans == result.decode('utf-8')}, rsult: {result}")
+
+if __name__ == '__main__':
+    main()
+
+
+"""
+Fixed XOR
+"""
+
+def xor(a: str, b: str) -> str:
+    if len(a) != len(b):
+        raise ValueError("Lengths must be equal")
+
+    return hex(int(a,16) ^ int(b,16))[2:]
+
+def main():
+    hex1 ='1c0111001f010100061a024b53535009181c'
+    hex2 = '686974207468652062756c6c277320657965'
+    ans = '746865206b696420646f6e277420706c6179'
+
+    print(f"correct? {ans == result}), result: {result}")
 
 if __name__ == '__main__':
     main()
