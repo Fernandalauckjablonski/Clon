@@ -42,6 +42,8 @@ def main():
     hex2 = '686974207468652062756c6c277320657965'
     ans = '746865206b696420646f6e277420706c6179'
 
+    result = xor(hex1, hex2)
+
     print(f"correct? {ans == result}), result: {result}")
 
 if __name__ == '__main__':
