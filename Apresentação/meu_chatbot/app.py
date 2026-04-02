@@ -19,8 +19,8 @@ GOOGLE_API_KEY = "AIzaSyDhg6l05OgnFhB7goNiO3WDTpEFmVm2UVE"
 genai.configure(api_key=GOOGLE_API_KEY)
 
 # LINHA 4.6: Escolhendo qual modelo do Gemini usar
-# gemini-1.5-flash = modelo rápido, gratuito e em português
-modelo = genai.GenerativeModel('gemini-1.5-flash')
+# gemini-pro = modelo rápido, gratuito e em português
+modelo = genai.GenerativeModel('gemini-2.5-flash')
 
 # LINHA 5: Nome do arquivo de memória
 ARQUIVO_MEMORIA = 'memoria.json'
