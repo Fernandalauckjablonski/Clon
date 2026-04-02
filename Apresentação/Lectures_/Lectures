@@ -58,7 +58,7 @@ Can artificial intelligence (AI) help in computer science education? A meta-anal
    - " the effects of AI on students’ learning achievement are still debatable (Kim & Lee, 2023)."
    Data selection
 - "A search was conducted in the following electronic databases: IEEE Xplore, Science Direct, Scopus, Taylor & Francis, and Web of Science. These databases were chosen because they are popular in the field of educational technology."
-basicamente eles compararam artigos da area da computacao antes e depois do surgimento da ia.
+eles reuniram 28 experimentos já publicados, todos comparando alunos que usaram IA com alunos que não usaram, e calcularam matematicamente o efeito médio dessa diferença.
 ![alt text](image.png)
 ![alt text](image-1.png)
 - "AI had a very large effect on students’ learning achievement in CS education"
@@ -67,3 +67,4 @@ basicamente eles compararam artigos da area da computacao antes e depois do surg
 ![alt text](image-4.png)
 ![alt text](image-5.png)
 - AI has a very large effect on learning achievement when it is used in computer science education compared to education generally, where several studies in the literature found that the effect was moderate (García-Martínez et al., 2023; Hwang, 2022; Wu & Yu, 2023). 
+- 
