@@ -56,3 +56,14 @@ Can artificial intelligence (AI) help in computer science education? A meta-anal
    - " se ha encontrado que la duración de la intervención de la IA y la distribución geográfica de los alumnos moderan el efecto de la IA en la educación en CC. " - e algo muito relativo de pessoa para pessoa. Em mim, por exemplo, pouco efeito deu tirar uma boa parte da tecnologia
    - "AI, on the other hand, has also been reported to support education by providing personalized learning content, recommendation, and predictions (OnesiOzigagun et al., 2024)." - A Ia ela pode ser usada para estudar uma vez que cada um aprende de uma forma diferente, entao ela flexibiliza o aprenizado, no entanto, poucas pessoas realmente usam a ia para estudar (12%)
    - " the effects of AI on students’ learning achievement are still debatable (Kim & Lee, 2023)."
+   Data selection
+- "A search was conducted in the following electronic databases: IEEE Xplore, Science Direct, Scopus, Taylor & Francis, and Web of Science. These databases were chosen because they are popular in the field of educational technology."
+basicamente eles compararam artigos da area da computacao antes e depois do surgimento da ia.
+![alt text](image.png)
+![alt text](image-1.png)
+- "AI had a very large effect on students’ learning achievement in CS education"
+- "Particularly, it is seen that all AI technologies had a significant positive effect, with some variation regarding the effect size; chatbots (g = 1.35, 95% CI = 0.77 to 1.94) and personalized learning systems (g = 1.21, 95% CI = 0.54 to 1.87) had a very large effect on students’ learning achievement, while ITS (g = 1.45, 95% CI = 0.68 to 2.21) had a huge effect."
+![alt text](image-2.png)
+![alt text](image-4.png)
+![alt text](image-5.png)
+- AI has a very large effect on learning achievement when it is used in computer science education compared to education generally, where several studies in the literature found that the effect was moderate (García-Martínez et al., 2023; Hwang, 2022; Wu & Yu, 2023). 
