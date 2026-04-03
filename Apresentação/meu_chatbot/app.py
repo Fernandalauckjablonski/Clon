@@ -15,7 +15,8 @@ app = Flask(__name__)
 app.secret_key = 'minha_chave_secreta'
 
 # LINHA 4.5: Configurando a chave da API do Google Gemini
-GOOGLE_API_KEY = "AIzaSyDhg6l05OgnFhB7goNiO3WDTpEFmVm2UVE"  
+GOOGLE_API_KEY = "COLOQUE SUA CHAVE API AQUI"
+genai.configure(api_key=GOOGLE_API_KEY)"  
 genai.configure(api_key=GOOGLE_API_KEY)
 
 # LINHA 4.6: Escolhendo qual modelo do Gemini usar
